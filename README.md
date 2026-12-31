@@ -114,17 +114,7 @@ Your browser will open automatically at `http://localhost:8501`.
 The best model (by accuracy) is automatically selected and used in the app.
 
 ---
-
-## Syllabus Coverage (Unit 1)
-
-| Syllabus Experiment | Covered in this project |
-|---------------------|-------------------------|
-| Exp 1 – Data preprocessing, Pandas, NumPy, Matplotlib | Yes – loading, missing-value handling, descriptive stats, plots |
-| Exp 2 – Exploratory Data Analysis | Yes – histograms, boxplots, correlation heatmap, class distribution |
-| Exp 3 – Supervised learning & classifier models | Yes – train/test split, three classic classifiers |
-| Exp 4 – Building classification models | Yes – full pipeline + evaluation metrics |
-
-Azure / Generative AI / Vision topics are **not** required for this core project and are left as optional future learning.
+as optional future learning.
 
 ---
 
