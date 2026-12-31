@@ -128,10 +128,4 @@ Azure / Generative AI / Vision topics are **not** required for this core project
 
 ---
 
-## Quick Viva Points
 
-- **Why classification?** Syllabus focuses on classifier models; categories Low/Medium/High are easy to interpret.
-- **Why synthetic data?** Easy to control, no privacy issues, perfect for first-semester demonstration.
-- **What is supervised learning?** We have labelled examples (features + correct Performance). The model learns the mapping.
-- **Train vs Test?** Model is trained on 80% of data and evaluated on the remaining 20% it has never seen.
-- **Limitations?** Synthetic data, few features, estimates only – not for real academic decisions.
